@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="ziyoplay: apps for TV, phone and desktop">
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.l{fill:none;stroke:#f3ece4;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.w{fill:none;stroke:#e5645f;stroke-width:4;stroke-linecap:round;stroke-dasharray:4 14;animation:f 1.6s linear infinite}
+.t{animation:p 3s ease-in-out infinite}.t2{animation-delay:.5s}.t3{animation-delay:1s}
+@keyframes f{to{stroke-dashoffset:-36}}
+@keyframes p{0%,100%{opacity:.45}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.w,.t{animation:none;opacity:1}}
+</style>
+<rect width="1200" height="400" rx="20" fill="#14181f"/>
+<text x="70" y="196" font-size="100" font-weight="700" letter-spacing="-3" fill="#f3ece4">ziyoplay</text>
+<text x="74" y="254" font-size="32" fill="#f3ece4">Apps for TV, phone and desktop</text>
+<text x="74" y="300" font-size="26" fill="#f08c86">TV, telefon va kompyuter uchun dasturlar</text>
+<!-- TV -->
+<rect class="l" x="680" y="80" width="300" height="180" rx="12"/><path class="l" d="M770 284h120M830 260v24"/>
+<g class="t"><rect x="704" y="104" width="150" height="84" rx="6" fill="#e5645f"/><path d="M766 128v36l30-18z" fill="#14181f"/></g>
+<g fill="#4a5361"><rect x="870" y="104" width="86" height="20" rx="4"/><rect x="870" y="136" width="86" height="20" rx="4"/><rect x="870" y="168" width="86" height="20" rx="4"/><rect x="704" y="208" width="74" height="30" rx="4"/><rect x="793" y="208" width="74" height="30" rx="4"/><rect x="882" y="208" width="74" height="30" rx="4"/></g>
+<!-- phone -->
+<rect class="l" x="1050" y="80" width="90" height="170" rx="16"/>
+<g class="t t2"><path d="M1095 122l26 10v22c0 18-12 28-26 34-14-6-26-16-26-34v-22z" fill="#e5645f"/><path d="M1084 154l8 9 15-18" fill="none" stroke="#14181f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path class="l" d="M1083 230h24"/>
+<!-- desktop -->
+<path class="l" d="M960 306h130a8 8 0 0 1 8 8v44H952v-44a8 8 0 0 1 8-8zM934 358h182"/>
+<g class="t t3" stroke="#e5645f" stroke-width="6" stroke-linecap="round"><path d="M995 328v12M1010 320v28M1025 326v16M1040 318v32M1055 328v12"/></g>
+<path class="w" d="M984 165h62"/><path class="w" d="M1095 254v48"/><path class="w" d="M830 292v42h100"/>
+</svg>
